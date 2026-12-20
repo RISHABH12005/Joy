@@ -1,0 +1,2 @@
+Model/*.blend filter=lfs diff=lfs merge=lfs -text
+Texture/*.png filter=lfs diff=lfs merge=lfs -text
